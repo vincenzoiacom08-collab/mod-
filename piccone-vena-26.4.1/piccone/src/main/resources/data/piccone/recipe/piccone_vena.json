@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["###", " | ", " | "],
+  "key": { "#": "minecraft:stone", "|": "minecraft:stick" },
+  "result": { "id": "piccone:piccone_vena", "count": 1 }
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "piccone",
+  "version": "${version}",
+  "name": "Piccone Vena",
+  "description": "Un piccone che scava 3x3x3 o un'intera vena.",
+  "environment": "*",
+  "entrypoints": { "main": ["it.piccone.PicconeMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
